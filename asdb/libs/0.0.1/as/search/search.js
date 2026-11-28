@@ -2,7 +2,7 @@
   const currentScript = document.currentScript;
   if (!currentScript) return;
 
-  const BASE_URL = "https://store.todaydb.com/asdb/libs/0.0.1/as/search";
+  const BASE_URL = "https://cdn.jsdelivr.net/gh/asclients/acdn@main/asdb/libs/0.0.1/as/search";
   const WORKER_URL = "https://dbsearch.asupdatemedia518.workers.dev";
   const CONTACT_EMAIL = "contact@todaydb.com";
   const CACHE_TTL_MS = 24 * 60 * 60 * 1000; 
