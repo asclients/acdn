@@ -11,7 +11,7 @@
 #tdstoreinput { width: 100%; border: none; outline: none; font-size: 16px; color: #333; background: transparent; padding: 0; line-height: 36px; z-index: 2; position: relative; }
 .tdstorebtn { display: flex; align-items: center; justify-content: center; width: auto; height: 34px; aspect-ratio: 1.5; font-size: 16px; color: #000; cursor: pointer; border: 1px solid #e1e1e1; border-radius: 30px; transition: 0.2s; font-weight: 700; margin-right: -10px; background: linear-gradient(90deg, #e5e4f3 0%, #e0eef6 100%); backdrop-filter: blur(8px); padding: 0 10px; border-color: #d1d1d1; }
 .tdstorebtn svg { width: 100%; height: 100%; transform: translateX(2px); }
-#tdstoresuggestions { display: none; position: absolute; top: 50px; left: 0; width: 100%; max-width: 1020px; background: #fff; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; padding: 0 10px 10px; z-index: 10000; }
+#tdstoresuggestions { display: none; position: absolute; top: 50px; left: 0; width: 100%; background: #fff; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.12); border: 1px solid #f0f0f0; padding: 0 10px 10px; z-index: 10000; }
 .tdstoresugitem { padding: 8px 20px; margin: 10px 0; cursor: pointer; font-size: 14px; line-height: normal; font-weight: 500; color: #333; background: #f7f7f7; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; transition: 0.1s; }
 .tdstoresugitem:hover { background: #ebebeb; }
 .tdstorearrow { color: #ccc; font-size: 18px; }
